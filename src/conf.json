@@ -1,0 +1,11 @@
+{
+  "loadData": {
+    "volume" : 240,
+    "slice": "all"
+  },
+  "viewData":{
+    "image": true,
+    "mask": true,
+    "mode": "all"
+  }
+}
